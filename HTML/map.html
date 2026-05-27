@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Map</title>
+
+    <link rel="icon" href="../Resources/globeIcon-dark.png" type="image/x-icon" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="../Resources/globeIcon-light.png" type="image/x-icon" media="(prefers-color-scheme: dark)">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body id="mapBody">
+    <nav>
+        <!-- <a href=""><img src="Resources/homeIcon_dark.png" alt="Home Icon"></a> -->
+        <a href="../index.html"><img src="../Resources/weatherIcon-default.png" alt="Weather Icon"></a>
+        <a id="active"><img src="../Resources/globeIcon-active.png" alt="Map Icon"></a>
+    </nav>
+
+    <div class="behind">
+        <form class="searchbar-map" id="weatherForm">
+            <input type="text" id="searchbar" name="cityName" placeholder="Enter a valid address/city/county or country">
+            
+            <a href="../index.html"><img src="../Resources/weatherIcon-default.png" alt="Weather Icon"></a>
+            <a id="active"><img src="../Resources/globeIcon-active.png" alt="Map Icon"></a>
+        </form>
+
+        <div class="content" id="map"></div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="../JavaScript/map.js" defer></script>
+</body>
+</html>
